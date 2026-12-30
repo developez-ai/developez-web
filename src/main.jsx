@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client'
 import './style.css'
 import { openlocal, reservalocal, taberna, gym, developez } from './imagenes.js'
 
-const WHATSAPP = import.meta.env.VITE_WHATSAPP || ''
+const WHATSAPP = import.meta.env.VITE_WHATSAPP || '34676417979'
 const EMAIL = import.meta.env.VITE_EMAIL || 'developez@hotmail.com'
 const waLink = WHATSAPP
   ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Hola Antonio, tengo un negocio y quiero que me apuntes a la lista de enero.')}`
@@ -192,7 +192,7 @@ function App(){
       <p>Antonio López Hidalgo · La Carlota (Córdoba) · Empiezo en enero de 2027</p>
       <p className="pie-nota">Hecha por mí, como las que hago para los demás.</p>
     </footer>
-    <a className="flotante" href="#lista">Lista de enero</a>
+    <a className="flotante-wa" href={waLink} target="_blank" rel="noreferrer" aria-label="Escribirme por WhatsApp">💬 WhatsApp</a>
   </>
 }
 createRoot(document.getElementById('root')).render(<App/>)
