@@ -110,6 +110,10 @@ function App(){
         <p className="kicker">Precios claros</p>
         <h2>Lo que cuesta, sin letra pequeña</h2>
         <p className="intro">Son precios de arranque, pensados para los primeros negocios de la zona. Lo que hablemos y quede por escrito es lo que pagas. Ni un euro más por sorpresa.</p>
+        <div className="problema">
+          <h3>Dime tu problema, que yo te lo resuelvo con una herramienta web</h3>
+          <p>¿Se te pierden citas porque todo va por teléfono y papel? ¿Cambias el menú cada día y la carta impresa siempre va tarde? ¿Tus clientes no te dejan reseñas, o cada socio del gimnasio lleva su rutina en una libreta? Cuéntame qué te quita tiempo y te monto una web o una app sencilla que te haga el trabajo más fácil. Si no se puede, también te lo digo.</p>
+        </div>
         <div className="grid">
           {servicios.map(s=>(
             <article key={s.n} className={s.destacado?'card destacada':'card'}>
